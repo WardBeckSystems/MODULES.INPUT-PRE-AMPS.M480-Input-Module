@@ -34,7 +34,7 @@ Photo of an M480A input module schematic drawing, title block at bottom right.
 - **Title block:** (86, 46)–(368, 150) mm: IShoockd · USED OM · DRN; · Mnish · DATE · CKD · SCALL
 - **Wiring (first pass):** 275 connected wire groups from 1,375 runs; labelled ends: 386 mm → Lto:; 373 mm → 2o48m NOMINAL FROM ATTENUATOR, R87, 4k7, SWG; 308 mm → 2o48m NOMINAL FROM ATTENUATOR, R86, 4k7, SWG; 239 mm → INPUT MODULE; 193 mm → C30, Zoohi, G.4khr, 3893 c32
 
-Every curve, box, word and wire group: [19xx - 480-02-002 - INPUT MODULE - ISS 1 (traced).json](../SCHEMATICS/19xx%20-%20480-02-002%20-%20INPUT%20MODULE%20-%20ISS%201%20(traced).json) (the CAD file: `19xx - 480-02-002 - INPUT MODULE - ISS 1 (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 480-02-002 - INPUT MODULE - ISS 1 (traced).json](../SCHEMATICS/19xx%20-%20480-02-002%20-%20INPUT%20MODULE%20-%20ISS%201%20%28traced%29.json) (the CAD file: `19xx - 480-02-002 - INPUT MODULE - ISS 1 (traced).dxf`).
 
 ## Full text
 

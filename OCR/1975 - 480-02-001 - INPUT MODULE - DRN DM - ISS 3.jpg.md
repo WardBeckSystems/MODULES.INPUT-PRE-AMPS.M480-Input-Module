@@ -39,7 +39,7 @@ Wiki page: [M480](../../../../PAGES/M480.md)
 - **Title block:** (699, 36)–(852, 68) mm: WBS WARD BeCK BybtemB · M430
 - **Wiring (first pass):** 229 connected wire groups from 1,813 runs; labelled ends: 799 mm → WBS, INPUT MODULE; 710 mm → C26, 028; 309 mm → 22/25, C3, Rmt, Ri3; 305 mm → C2i, 33/1, PPESENCE; 272 mm → C37, 10120, CR5, R7o
 
-Every curve, box, word and wire group: [1975 - 480-02-001 - INPUT MODULE - DRN DM - ISS 3 (traced).json](../SCHEMATICS/1975%20-%20480-02-001%20-%20INPUT%20MODULE%20-%20DRN%20DM%20-%20ISS%203%20(traced).json) (the CAD file: `1975 - 480-02-001 - INPUT MODULE - DRN DM - ISS 3 (traced).dxf`).
+Every curve, box, word and wire group: [1975 - 480-02-001 - INPUT MODULE - DRN DM - ISS 3 (traced).json](../SCHEMATICS/1975%20-%20480-02-001%20-%20INPUT%20MODULE%20-%20DRN%20DM%20-%20ISS%203%20%28traced%29.json) (the CAD file: `1975 - 480-02-001 - INPUT MODULE - DRN DM - ISS 3 (traced).dxf`).
 
 ## Full text
 
