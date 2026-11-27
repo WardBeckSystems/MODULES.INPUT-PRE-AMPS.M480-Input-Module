@@ -40,6 +40,15 @@ _Mechanical drawings: front panels, cover plates, metalwork and hardware (-03- d
 
 Not on Google Drive yet: `1975 - 480-03-005 - BRACKET - TRANS. (60-7) MTG - DRN REB - ISS 1.jpg`
 
+## 3-D model
+
+[`MECHANICAL/M480.stl`](MECHANICAL/M480.stl) (GitHub turns it in 3-D) · [view, change and generate it on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/2026/stl.html?m=M480)
+
+- **Size:** 40.37 × 195.82 mm panel, 165 mm deep, 3.2 mm plate (the drawing sheet, taken as drawn 1:1)
+- **From the drawing:** 14 holes and cut-outs, 0 knobs (front panel: `MECHANICAL/M480 - front panel.svg`)
+- the drawn panel is 0.15 wide to high, the size 0.21: placed by its height
+- Made by `tools/module_models.py` (→ `MECHANICAL/M480.model.json`) and `tools/stl/make_stl.mjs` in [WBSps.ca](https://github.com/WardBeckSystems/WBSps.ca); the site makes the same STL from the same JSON.
+
 ## Schematics
 
 _Electrical drawings: schematics (-02-), functional diagrams (-01-), component layouts (-06-), wiring (-09-), PCB files (.pcb .dsn), and beside each scan its `(EXTRACTED).svg`: the vectors traced from it._
