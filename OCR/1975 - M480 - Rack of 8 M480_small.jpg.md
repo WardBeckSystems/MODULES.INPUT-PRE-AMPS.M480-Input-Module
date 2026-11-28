@@ -1,5 +1,5 @@
 # 1975 - M480 - Rack of 8 M480_small.jpg
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** 1975 (module estimate (month))

@@ -1,5 +1,5 @@
 # 1979 - 480-01-001 - M480B INPUT MODULE FUNCTIONAL DIAGRAM - DRN P. MAHONEY - ENG MRW - ISS 1 (3).jpg
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** 1979 (title block date)

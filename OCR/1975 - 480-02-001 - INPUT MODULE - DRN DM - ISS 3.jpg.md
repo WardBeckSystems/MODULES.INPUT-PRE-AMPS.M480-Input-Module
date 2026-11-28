@@ -1,5 +1,5 @@
 # 1975 - 480-02-001 - INPUT MODULE - DRN DM - ISS 3.jpg
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** 1975 (title block date)

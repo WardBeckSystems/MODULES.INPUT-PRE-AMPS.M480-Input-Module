@@ -1,6 +1,6 @@
 # M480 Input Module · Input Pre Amps
 
-Ward-Beck Systems M480, 1975|8. Wiki page: [M480 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M480.html)
+Ward-Beck Systems M480, 1975|8. Wiki page: [M480 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M480-Input-Module/)
 
 | Folder | What is in it | Files |
 |---|---|---|

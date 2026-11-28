@@ -1,5 +1,5 @@
 # 19xx - 480-02-002 - INPUT MODULE - ISS 1.jpg
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** unknown (title block (read by eye))

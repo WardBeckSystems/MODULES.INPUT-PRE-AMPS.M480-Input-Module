@@ -1,5 +1,5 @@
 # 1982 - 480-01-002 - M480C INPUT MODULE FUNCTIONAL DIAGRAM - DRN ML - ENG MRW - ISS 1.jpg
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** 1982 (title block date)

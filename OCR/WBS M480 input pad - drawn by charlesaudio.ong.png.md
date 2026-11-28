@@ -1,5 +1,5 @@
 # WBS M480 input pad - drawn by charlesaudio.ong.png
-Wiki page: [M480](../../../../PAGES/M480.md)
+Wiki page: [M480](../)
 
 
 - **Year:** unknown (title block (read by eye))
