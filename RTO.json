@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M480/M480.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M480-Input-Module/PINOUTS/M480.rto144.json"
  ],
  "pins": [
   {
@@ -199,6 +199,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M480/M480.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M480-Input-Module/PINOUTS/M480.rto144.json"
  }
 }
