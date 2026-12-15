@@ -12,6 +12,6 @@ _Ward Beck Systems M480 mic pre and eq pair racked up with power._
 
 Ward Beck Systems M480 mic pre and eq pair racked up with power.. Ward Beck Systems M480 mic pre and eq pair racked up with power. This is for both modules that are racked up and work perfectly. Ward Beck Systems M480 mic pre and eq pair racked up with power. This is for both modules that are racked up and work perfectly.
 
-![M480 - Input Module - 198664880595 - 01.jpg](<M480 - Input Module - 198664880595 - 01.jpg>)
-![M480 - Input Module - 198664880595 - 02.jpg](<M480 - Input Module - 198664880595 - 02.jpg>)
-![M480 - Input Module - 198664880595 - 03.jpg](<M480 - Input Module - 198664880595 - 03.jpg>)
+![M480 - Input Module - 198664880595 - 01.jpg](<198664880595 - 01.jpg>)
+![M480 - Input Module - 198664880595 - 02.jpg](<198664880595 - 02.jpg>)
+![M480 - Input Module - 198664880595 - 03.jpg](<198664880595 - 03.jpg>)

@@ -30,13 +30,13 @@ since item is used and vintage, im sorry but no returns but i guarantee it in go
 
 please ask questions as I probably left something out.   Search Gearslutz for more Wardbeck info.
 
-![M480 - Input Module - 49285416 - 01.jpg](<M480 - Input Module - 49285416 - 01.jpg>)
-![M480 - Input Module - 49285416 - 02.jpg](<M480 - Input Module - 49285416 - 02.jpg>)
-![M480 - Input Module - 49285416 - 03.jpg](<M480 - Input Module - 49285416 - 03.jpg>)
-![M480 - Input Module - 49285416 - 04.jpg](<M480 - Input Module - 49285416 - 04.jpg>)
-![M480 - Input Module - 49285416 - 05.jpg](<M480 - Input Module - 49285416 - 05.jpg>)
-![M480 - Input Module - 49285416 - 06.jpg](<M480 - Input Module - 49285416 - 06.jpg>)
-![M480 - Input Module - 49285416 - 07.jpg](<M480 - Input Module - 49285416 - 07.jpg>)
-![M480 - Input Module - 49285416 - 08.jpg](<M480 - Input Module - 49285416 - 08.jpg>)
-![M480 - Input Module - 49285416 - 09.jpg](<M480 - Input Module - 49285416 - 09.jpg>)
-![M480 - Input Module - 49285416 - 10.jpg](<M480 - Input Module - 49285416 - 10.jpg>)
+![M480 - Input Module - 49285416 - 01.jpg](<49285416 - 01.jpg>)
+![M480 - Input Module - 49285416 - 02.jpg](<49285416 - 02.jpg>)
+![M480 - Input Module - 49285416 - 03.jpg](<49285416 - 03.jpg>)
+![M480 - Input Module - 49285416 - 04.jpg](<49285416 - 04.jpg>)
+![M480 - Input Module - 49285416 - 05.jpg](<49285416 - 05.jpg>)
+![M480 - Input Module - 49285416 - 06.jpg](<49285416 - 06.jpg>)
+![M480 - Input Module - 49285416 - 07.jpg](<49285416 - 07.jpg>)
+![M480 - Input Module - 49285416 - 08.jpg](<49285416 - 08.jpg>)
+![M480 - Input Module - 49285416 - 09.jpg](<49285416 - 09.jpg>)
+![M480 - Input Module - 49285416 - 10.jpg](<49285416 - 10.jpg>)
